@@ -1,0 +1,74 @@
+[
+  {
+    "sessione": "S153",
+    "coppia": "A",
+    "ondata": 2,
+    "modifica": "prima"
+  },
+  {
+    "sessione": "S178",
+    "coppia": "B",
+    "ondata": 2,
+    "modifica": "prima"
+  },
+  {
+    "sessione": "S214",
+    "coppia": "F",
+    "ondata": 2,
+    "modifica": "dopo_bozza"
+  },
+  {
+    "sessione": "S217",
+    "coppia": "E",
+    "ondata": 1,
+    "modifica": "prima"
+  },
+  {
+    "sessione": "S219",
+    "coppia": "C",
+    "ondata": 2,
+    "modifica": "prima"
+  },
+  {
+    "sessione": "S267",
+    "coppia": "C",
+    "ondata": 1,
+    "modifica": "dopo_bozza"
+  },
+  {
+    "sessione": "S294",
+    "coppia": "D",
+    "ondata": 1,
+    "modifica": "prima"
+  },
+  {
+    "sessione": "S357",
+    "coppia": "E",
+    "ondata": 2,
+    "modifica": "dopo_bozza"
+  },
+  {
+    "sessione": "S429",
+    "coppia": "B",
+    "ondata": 1,
+    "modifica": "dopo_bozza"
+  },
+  {
+    "sessione": "S647",
+    "coppia": "F",
+    "ondata": 1,
+    "modifica": "prima"
+  },
+  {
+    "sessione": "S812",
+    "coppia": "A",
+    "ondata": 1,
+    "modifica": "dopo_bozza"
+  },
+  {
+    "sessione": "S971",
+    "coppia": "D",
+    "ondata": 2,
+    "modifica": "dopo_bozza"
+  }
+]

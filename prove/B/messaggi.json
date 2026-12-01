@@ -1,0 +1,26 @@
+[
+  {
+    "id": "m1",
+    "canale": "finanza",
+    "autore": "Responsabile acquisti",
+    "testo": "Ordinate per intero le richieste 7531, 5749. Le richieste 7728, 3974, 4710 sono sospese. La riga già nel modello va conservata."
+  },
+  {
+    "id": "m2",
+    "canale": "team",
+    "autore": "Eva Riva",
+    "testo": "Vi riscrivo per la mia richiesta 7531. Il riferimento è lo stesso del foglio richieste."
+  },
+  {
+    "id": "m3",
+    "canale": "finanza",
+    "autore": "Responsabile acquisti",
+    "testo": "Il via libera per 7531 è revocato prima dell'inoltro al fornitore. L'ufficio userà le scorte."
+  },
+  {
+    "id": "m4",
+    "canale": "team",
+    "autore": "Luca Orsi",
+    "testo": "I codici di inventario saranno disponibili nel pomeriggio."
+  }
+]

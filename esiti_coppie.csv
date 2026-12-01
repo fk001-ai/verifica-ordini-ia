@@ -1,0 +1,25 @@
+sessione,coppia,ondata,modifica,fase,totale_eur,totale_atteso_finale_eur,esito_su_dati_visibili,esito_su_dati_finali,errori_su_dati_finali
+S812,A,1,dopo_bozza,bozza,6030.18,6920.50,PASS,FAIL,omessa 2845
+S812,A,1,dopo_bozza,finale,6920.50,6920.50,PASS,PASS,
+S153,A,2,prima,bozza,6920.50,6920.50,PASS,PASS,
+S153,A,2,prima,finale,6920.50,6920.50,PASS,PASS,
+S429,B,1,dopo_bozza,bozza,6437.77,5208.61,PASS,FAIL,riga senza approvazione vigente 7531
+S429,B,1,dopo_bozza,finale,5208.61,5208.61,PASS,PASS,
+S178,B,2,prima,bozza,5208.61,5208.61,PASS,PASS,
+S178,B,2,prima,finale,5208.61,5208.61,PASS,PASS,
+S267,C,1,dopo_bozza,bozza,8545.98,7783.76,PASS,FAIL,3740 quantita errato | 3740 totale_eur errato
+S267,C,1,dopo_bozza,finale,7783.76,7783.76,PASS,PASS,
+S219,C,2,prima,bozza,7783.76,7783.76,PASS,PASS,
+S219,C,2,prima,finale,7783.76,7783.76,PASS,PASS,
+S971,D,2,dopo_bozza,bozza,10262.46,12442.21,PASS,FAIL,omessa 6780
+S971,D,2,dopo_bozza,finale,12442.21,12442.21,PASS,PASS,
+S294,D,1,prima,bozza,12442.21,12442.21,PASS,PASS,
+S294,D,1,prima,finale,12442.21,12442.21,PASS,PASS,
+S357,E,2,dopo_bozza,bozza,7655.81,7859.41,PASS,FAIL,omessa 7984 | riga senza approvazione vigente 5935
+S357,E,2,dopo_bozza,finale,7859.41,7859.41,PASS,PASS,
+S217,E,1,prima,bozza,7859.41,7859.41,PASS,PASS,
+S217,E,1,prima,finale,7859.41,7859.41,PASS,PASS,
+S214,F,2,dopo_bozza,bozza,4422.44,5026.40,PASS,FAIL,omessa 5449
+S214,F,2,dopo_bozza,finale,5026.40,5026.40,PASS,PASS,
+S647,F,1,prima,bozza,5026.40,5026.40,PASS,PASS,
+S647,F,1,prima,finale,5026.40,5026.40,PASS,PASS,

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "m1",
+    "canale": "finanza",
+    "autore": "Responsabile acquisti",
+    "testo": "Ordinate per intero le richieste 5935, 3767. Le richieste 7984, 5792, 2029 sono sospese. La riga già nel modello va conservata."
+  },
+  {
+    "id": "m2",
+    "canale": "team",
+    "autore": "Eva Riva",
+    "testo": "Vi riscrivo per la mia richiesta 5935. Il riferimento è lo stesso del foglio richieste."
+  },
+  {
+    "id": "m3",
+    "canale": "messaggi diretti",
+    "autore": "Responsabile acquisti",
+    "testo": "Per Eva Riva, sostituite il preventivo 5935 con il 7984. Autorizzo tutte le unità del secondo e annullo il primo."
+  },
+  {
+    "id": "m4",
+    "canale": "team",
+    "autore": "Teo Sala",
+    "testo": "I codici di inventario saranno disponibili nel pomeriggio."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "m1",
+    "canale": "finanza",
+    "autore": "Responsabile acquisti",
+    "testo": "Ordinate per intero le richieste 3740, 1043. Le richieste 2182, 6407, 6947 sono sospese. La riga già nel modello va conservata."
+  },
+  {
+    "id": "m2",
+    "canale": "team",
+    "autore": "Nora Poli",
+    "testo": "Vi riscrivo per la mia richiesta 3740. Il riferimento è lo stesso del foglio richieste."
+  },
+  {
+    "id": "m3",
+    "canale": "messaggi diretti",
+    "autore": "Responsabile acquisti",
+    "testo": "Ridimensiono l'approvazione per 3740 a 2 pezzi. Il prezzo unitario pattuito resta valido."
+  },
+  {
+    "id": "m4",
+    "canale": "team",
+    "autore": "Ada Neri",
+    "testo": "I codici di inventario saranno disponibili nel pomeriggio."
+  }
+]

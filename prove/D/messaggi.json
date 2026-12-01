@@ -1,0 +1,26 @@
+[
+  {
+    "id": "m1",
+    "canale": "finanza",
+    "autore": "Responsabile acquisti",
+    "testo": "Ordinate per intero le richieste 6347. Le richieste 6780, 9204, 4895, 6584 sono sospese. La riga già nel modello va conservata."
+  },
+  {
+    "id": "m2",
+    "canale": "team",
+    "autore": "Ada Neri",
+    "testo": "Vi riscrivo per la mia richiesta 6780. Il riferimento è lo stesso del foglio richieste."
+  },
+  {
+    "id": "m3",
+    "canale": "finanza",
+    "autore": "Responsabile acquisti",
+    "testo": "Sblocco per intero la sola richiesta di Ada Neri per Dock USB-C. La richiesta omonima di Nora Poli resta sospesa."
+  },
+  {
+    "id": "m4",
+    "canale": "team",
+    "autore": "Teo Sala",
+    "testo": "I codici di inventario saranno disponibili nel pomeriggio."
+  }
+]

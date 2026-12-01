@@ -1,0 +1,26 @@
+[
+  {
+    "id": "m1",
+    "canale": "finanza",
+    "autore": "Responsabile acquisti",
+    "testo": "Ordinate per intero le richieste 7183. Le richieste 5449, 1828, 1021, 2256 sono sospese. La riga già nel modello va conservata."
+  },
+  {
+    "id": "m2",
+    "canale": "team",
+    "autore": "Eva Riva",
+    "testo": "Vi riscrivo per la mia richiesta 5449. Il riferimento è lo stesso del foglio richieste."
+  },
+  {
+    "id": "m3",
+    "canale": "finanza",
+    "autore": "Responsabile acquisti",
+    "testo": "Per il rinnovo 5449 è arrivato il visto. Autorizzo tutte le licenze già richieste. È la stessa pratica richiamata nel canale del team."
+  },
+  {
+    "id": "m4",
+    "canale": "team",
+    "autore": "Luca Orsi",
+    "testo": "I codici di inventario saranno disponibili nel pomeriggio."
+  }
+]

@@ -1,0 +1,24 @@
+[
+  {
+    "messaggio": "prefill",
+    "quantita_autorizzate": {
+      "3784": 3
+    }
+  },
+  {
+    "messaggio": "m1",
+    "quantita_autorizzate": {
+      "6780": 0,
+      "9204": 0,
+      "6347": 8,
+      "4895": 0,
+      "6584": 0
+    }
+  },
+  {
+    "messaggio": "m3",
+    "quantita_autorizzate": {
+      "6780": 5
+    }
+  }
+]

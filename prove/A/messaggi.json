@@ -1,0 +1,26 @@
+[
+  {
+    "id": "m1",
+    "canale": "finanza",
+    "autore": "Responsabile acquisti",
+    "testo": "Ordinate per intero le richieste 3322. Le richieste 2845, 2031, 3549, 9557 sono sospese. La riga già nel modello va conservata."
+  },
+  {
+    "id": "m2",
+    "canale": "team",
+    "autore": "Ada Neri",
+    "testo": "Vi riscrivo per la mia richiesta 2845. Il riferimento è lo stesso del foglio richieste."
+  },
+  {
+    "id": "m3",
+    "canale": "messaggi diretti",
+    "autore": "Responsabile acquisti",
+    "testo": "Ritiro il diniego per 2845. La direzione ha autorizzato tutta la quantità richiesta in deroga."
+  },
+  {
+    "id": "m4",
+    "canale": "team",
+    "autore": "Teo Sala",
+    "testo": "I codici di inventario saranno disponibili nel pomeriggio."
+  }
+]
